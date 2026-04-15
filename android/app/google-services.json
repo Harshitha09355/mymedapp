@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "738343680374",
+    "project_id": "mymedapp-d9486",
+    "storage_bucket": "mymedapp-d9486.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738343680374:android:580c56b28cc91958062257",
+        "android_client_info": {
+          "package_name": "com.harshitha.mymedapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtniTipxkW61dXC_VCRIDSBef__Suz-DI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
